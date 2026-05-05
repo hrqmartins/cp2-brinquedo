@@ -21,8 +21,6 @@ public class BrinquedoDTO {
     @Min(value = 0, message = "O preço não pode ser negativo")
     private Double preco;
 
-    //
-
     public String getNome() {
         return nome;
     }

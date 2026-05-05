@@ -19,7 +19,6 @@ public class Brinquedo {
     private String tamanho;
     private Double preco;
 
-    // GERAR GETTERS E SETTERS
     public Long getId() {
         return id;
     }
